@@ -21,4 +21,4 @@ Senior Cloud App and Infra Engineer at Global Brands Group, where I lead on-prem
 
 ### Contact
 
-[aboziedmuhammed@gmail.com](mailto:aboziedmuhammed@gmail.com)
+[aboziedmuhammed@gmail.com](mailto:aboziedmuhammed@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammed-abozied-4558a71aa)
